@@ -7,4 +7,4 @@ Welcome to my cybersecurity learning repository! Here I document my step-by-step
 * **TryHackMe** (Guided cybersecurity labs)
 
 ## 📂 My Writeups
-* [01 - Obedient Cat (PicoCTF)](./obedient-cat.md) *(Coming next!)*
+* [01 - Obedient Cat (PicoCTF)](./obedient-cat.md) *(Coming next!)* //
